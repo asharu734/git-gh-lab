@@ -6,3 +6,7 @@ Did you know I'm following an AI-generated activity to study git and GitHub?
 
 ## Working Tree
 * `git add` goes to Staging
+
+## Staging
+* `git commit` goes to HEAD
+* `git restore` goes back to Working Tree
